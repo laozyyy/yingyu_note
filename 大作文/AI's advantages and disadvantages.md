@@ -1,0 +1,9 @@
+Nowadays, science and technology are advancing at an unprecedented pace. Among them, the technology represented by artificial intelligence is the most prominent. While offering tremendous convenience, AI also brings a huge dispute on itself. Many people concern about the prospective threat and uncontrollability of AI. In my opinion, however, the benefits brought by AI far outweigh the drawbacks.
+
+AI helps us live and work efficiently. With the powerful ability to search for information, we can touch every helpful information we need while we are working   or just want to determine what to eat tonight. At work, specifically,  AI can assist us to accomplish a series of complex missions like data analysis, report writing or decision-making support.
+
+Al supports us mentally. As the pace of society accelerating, individuals' emotional needs are increasingly overlooked. We can hardly find a person to pour out our heart. AI as a companion, surprisingly, is able to support us emotionally. Owing to the strong ability to reason, AI can sense even the slightest mood of our own, comforting us in the most acceptable way.
+
+From a macro perspective, it is the best practice to embrace the new technologies, for the development of them is inevitable and unstoppable. We can't halt the advancement of AI whatsoever, but being ready for it.
+
+Admittedly, AI causes a series of issues like the lack of privacy and the information security. Nevertheless, both computers and televisions were resisted initially for similar problems, but they have now been completely accepted. In summary, we should take advance of AI, meanwhile, be prepared to handle the problems it will bring. 
